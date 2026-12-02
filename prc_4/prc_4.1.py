@@ -6,3 +6,4 @@ def show():
 
 show()
 print(x)
+
